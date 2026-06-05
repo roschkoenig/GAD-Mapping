@@ -8,5 +8,13 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
+# Data (large binaries — download locally)
+data/raw/*.mat
+data/atlas/*.tif
+data/atlas/gad2_montage.png
+data/atlas/gad2_provenance.json
+data/atlas/region_labels_provenance.json
+data/atlas/anatomy.txt
+
 # macOS
 .DS_Store
