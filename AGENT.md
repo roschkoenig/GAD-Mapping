@@ -142,7 +142,8 @@ seizure_onset_gad2/
 │   └── run_pipeline.py       # end-to-end run for one fish, saves results to interim/
 ├── notebooks/
 │   ├── explore.ipynb           # Step 1: atlas QC, coordinate validation
-│   └── bursts_by_region.ipynb  # Step 2: burst detection, onset hotspots by Pajevic region
+│   ├── bursts_by_region.ipynb  # Step 2: burst detection, onset hotspots → saves data/interim/
+│   └── gad2_vs_onset.ipynb     # Step 3: GAD2/elavl3 enrichment vs onset + spin test
 └── results/
     └── figures/
 ```

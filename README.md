@@ -20,3 +20,4 @@ See [AGENT.md](AGENT.md) for pipeline design, data sources, and implementation g
 |----------|------|
 | [`notebooks/explore.ipynb`](notebooks/explore.ipynb) | Atlas download, coordinate QC |
 | [`notebooks/bursts_by_region.ipynb`](notebooks/bursts_by_region.ipynb) | Burst detection, regional onset hotspots (pedagogical) |
+| [`notebooks/gad2_vs_onset.ipynb`](notebooks/gad2_vs_onset.ipynb) | GAD2 enrichment vs onset, spin-test null |

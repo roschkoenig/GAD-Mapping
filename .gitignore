@@ -15,6 +15,8 @@ data/atlas/gad2_montage.png
 data/atlas/gad2_provenance.json
 data/atlas/region_labels_provenance.json
 data/atlas/anatomy.txt
+data/interim/*
+!data/interim/README.md
 
 # macOS
 .DS_Store
