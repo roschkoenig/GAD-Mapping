@@ -48,3 +48,4 @@ Re-running Step 2 for the same fish **overwrites** that folder silently.
 - `table_format`, `saved_files` — which table files were written
 - `saved_at` — ISO-8601 UTC timestamp
 - `notebook` — producing notebook filename
+- `shuffle_null` — (Step 2) temporal shuffle results: observed vs null regional HHI, burst counts, `p_hhi`

@@ -160,6 +160,8 @@ def show_atlas_plane(
     col_axis: int,
     *,
     cmap: str = "gray",
+    vmin: float | None = None,
+    vmax: float | None = None,
 ) -> None:
     """Draw an atlas slice/MIP with scatter-aligned voxel coordinates."""
     ax.imshow(
@@ -168,6 +170,8 @@ def show_atlas_plane(
         origin="lower",
         aspect="equal",
         extent=plane_voxel_extent(atlas_shape, row_axis, col_axis),
+        vmin=vmin,
+        vmax=vmax,
     )
     left, right, bottom, top = plane_voxel_extent(atlas_shape, row_axis, col_axis)
     ax.set_xlim(left, right)
